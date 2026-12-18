@@ -1,74 +1,39 @@
-<h1 align="center">Hi there 👋, I'm Saadi Mohammed Chowdhury</h1>
-<h3 align="center">Full-Stack Software Engineer | React • Next.js • Django • Microservices</h3>
+<p align="center"><img src="assets/banner.svg" width="100%"/></p>
 
 <p align="center">
-  <strong>4 years of experience building scalable web applications, REST APIs, and microservice-based systems.</strong><br />
-  Passionate about clean code, robust architecture, and solving real-world problems with elegant software solutions.
+<a href="mailto:saadimohammed.ca@gmail.com"><img src="https://img.shields.io/badge/saadimohammed.ca@gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=f472b6"/></a>
+<a href="https://www.linkedin.com/in/saadi-mohammed/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8"/></a>
+<a href="https://gitlab.com/saadi.techlogicians"><img src="https://img.shields.io/badge/GitLab-0f172a?style=for-the-badge&logo=gitlab&logoColor=fb923c"/></a>
 </p>
 
----
+<p align="center"><img src="assets/impact.svg" width="100%"/></p>
 
-### 🧑‍💻 About Me
-
-- 🔭 Currently building **Next.js-based marketing & admin analytics tools**
-- 🌱 Exploring **Prisma**, **Docker**, and advanced **API design patterns**
-- ☁️ Working with **Kubernetes**, **AWS**, and cloud deployment pipelines
-- 💬 Let's talk about **React**, **Django REST**, **PostgreSQL**, **SQL optimization**, or **microservices**
-- 📫 Reach me at: [saadimohammed149@gmail.com](mailto:saadimohammed149@gmail.com)
-- 🌍 Portfolio: [linkedin.com/in/saadi-mohammed](https://linkedin.com/in/saadi-mohammed)
-- ⚡ Fun fact: *I build systems that outlive tutorials.*
-
----
-
-### 🛠️ Technologies & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
+<h2>⚡ Now building</h2>
+<p>
+<a href="https://github.com/saadi299/commutiny"><img src="assets/commutiny.svg" width="49%"/></a>
+<img src="assets/agents.svg" width="49%"/>
 </p>
 
----
-
-### 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saadi299&show_icons=true&theme=default&hide_border=false&count_private=true" />
+<h2>🏆 Selected work</h2>
+<p>
+<a href="https://www.jameslaw.co.nz/instant-report"><img src="assets/instant-report.svg" width="49%"/></a>
+<a href="https://gitlab.com/saadi.techlogicians/techlogicians_restaurant"><img src="assets/restaurant.svg" width="49%"/></a>
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saadi299&theme=default" />
+<p>
+<a href="https://brigtal.com"><img src="assets/brigtal.svg" width="49%"/></a>
+<a href="https://ictprimms.gov.my"><img src="assets/primms.svg" width="49%"/></a>
 </p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadi299&layout=compact&theme=default" />
+<p>
+<a href="https://gitlab.com/saadi.techlogicians/email-sending-portal"><img src="assets/email-portal.svg" width="98.5%"/></a>
 </p>
 
----
+<h2>🌱 Learning &amp; community</h2>
+<p><img src="assets/events.svg" width="98.5%"/></p>
 
-### ✨ Featured Projects 
+<h2>🧰 Toolbox</h2>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,django,ts,js,react,nextjs,angular,prisma,postgres,mysql,redis,rabbitmq,docker,kubernetes,aws,gcp,linux,githubactions&perline=9"/></p>
+<p align="center"><b>Also:</b> Celery · Web scraping with Selenium, BeautifulSoup and Scrapy · Pandas · Stripe · VPS and on-premise deployment</p>
 
-| Project | Description |
-|--------|-------------|
-| 🔹 **Food Ordering System** | Scalable microservices app using React, Django REST, Docker |
-| 🔹 **PNP CRM Tool** | Real estate CRM with Next.js + Django + PostgreSQL |
-| 🔹 **Email Portal** | Marketing platform built with Django, jQuery, PostgreSQL |
-| 🔹 **Admin Analytics Panel** | Internal admin dashboard with advanced reporting |
-| 🔹 **Invoice Generator** | Custom invoice system with dynamic form builder |
-| 🔹 **Web Scraping Tools** *(optional)* | Scripts using BeautifulSoup / Scrapy for automation |
-
----
-
-### 🤝 Let’s Connect
-
-<p align="center">
-  <a href="mailto:saadimohammed149@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/saadi-mohammed"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/saadi299"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<h2>📬 Reach me</h2>
+<p align="center">📧 <a href="mailto:saadimohammed.ca@gmail.com"><b>saadimohammed.ca@gmail.com</b></a> &nbsp;·&nbsp; 💼 <a href="https://www.linkedin.com/in/saadi-mohammed/"><b>linkedin.com/in/saadi-mohammed</b></a> &nbsp;·&nbsp; 📍 Toronto, ON</p>
+<p align="center"><sub>Most client work lives in private repos. Happy to walk through the code and architecture in an interview.</sub></p>
